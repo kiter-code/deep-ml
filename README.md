@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**60** solved · 38 problems · 2 labs · 20 math · 0 intuition
+**61** solved · 39 problems · 2 labs · 20 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Ordinal Encoding for Categorical Features](https://www.deep-ml.com/problems/843) | medium | 2026-11-27 | [solution](problems/0843-ordinal-encoding-for-categorical-features) |
 | [Outlier Detection and Removal Using IQR Method](https://www.deep-ml.com/problems/355) | medium | 2026-11-27 | [solution](problems/0355-outlier-detection-and-removal-using-iqr-method) |
 | [Plan a Factory's Production with a Linear Program](https://www.deep-ml.com/problems/2188) | medium | 2026-11-27 | [solution](problems/2188-plan-a-factory-s-production-with-a-linear-program) |
+| [Recursive Feature Elimination with Linear Regression](https://www.deep-ml.com/problems/2178) | medium | 2026-12-01 | [solution](problems/2178-recursive-feature-elimination-with-linear-regression) |
 | [Risk Functions of Mean, Median and Shrinkage Estimators](https://www.deep-ml.com/problems/1761) | medium | 2026-12-01 | [solution](problems/1761-risk-functions-of-mean-median-and-shrinkage-estimators) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-11-26 | [solution](problems/0842-standardscaler-fit-and-transform) |
 

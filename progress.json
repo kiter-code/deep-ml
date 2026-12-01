@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:38:04.669Z",
+  "generated_at": "2026-12-01T10:43:09.267Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -740,6 +740,19 @@
       "last_pushed_at": "2026-12-01T10:38:02.603Z",
       "language": "python",
       "lines": 139
+    },
+    "problem:2178": {
+      "kind": "problem",
+      "id": "2178",
+      "title": "Recursive Feature Elimination with Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2178",
+      "path": "problems/2178-recursive-feature-elimination-with-linear-regression",
+      "first_solved_at": "2026-12-01T10:43:07.589Z",
+      "last_pushed_at": "2026-12-01T10:43:07.589Z",
+      "language": "python",
+      "lines": 103
     }
   }
 }
