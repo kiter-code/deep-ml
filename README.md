@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 39 problems · 2 labs · 20 math · 0 intuition
+**62** solved · 39 problems · 2 labs · 20 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -83,6 +83,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-11-30 | [solution](math/0118-interpolation-and-double-descent) |
 | [KKT on the l1-Ball QP](https://www.deep-ml.com/math-problems/419) | hard | 2026-11-27 | [solution](math/0419-kkt-on-the-l1-ball-qp) |
 | [Risk Functions of Estimators: Mean, Median, Constant and Shrinkage; Bayes Risk and Minimax](https://www.deep-ml.com/math-problems/397) | hard | 2026-12-01 | [solution](math/0397-risk-functions-of-estimators-mean-median-constant-and-shrinkage-bayes-risk-and-minimax) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-01 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 
 ---
 
