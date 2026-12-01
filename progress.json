@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:26:23.344Z",
+  "generated_at": "2026-12-01T09:30:12.483Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -705,6 +705,17 @@
       "path": "math/0398-a-finite-class-pac-bound-from-hoeffding-and-the-union-bound",
       "first_solved_at": "2026-12-01T09:26:22.653Z",
       "last_pushed_at": "2026-12-01T09:26:22.653Z"
+    },
+    "math:390": {
+      "kind": "math",
+      "id": "390",
+      "title": "When a Biased Estimator Wins: MSE of the Shrunk Gaussian Mean",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/390",
+      "path": "math/0390-when-a-biased-estimator-wins-mse-of-the-shrunk-gaussian-mean",
+      "first_solved_at": "2026-12-01T09:30:10.517Z",
+      "last_pushed_at": "2026-12-01T09:30:10.517Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**57** solved · 37 problems · 2 labs · 18 math · 0 intuition
+**58** solved · 37 problems · 2 labs · 19 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -77,6 +77,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-27 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-27 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [What Goes Wrong in High Dimensions](https://www.deep-ml.com/math-problems/109) | medium | 2026-11-30 | [solution](math/0109-what-goes-wrong-in-high-dimensions) |
+| [When a Biased Estimator Wins: MSE of the Shrunk Gaussian Mean](https://www.deep-ml.com/math-problems/390) | medium | 2026-12-01 | [solution](math/0390-when-a-biased-estimator-wins-mse-of-the-shrunk-gaussian-mean) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-11-30 | [solution](math/0118-interpolation-and-double-descent) |
 | [KKT on the l1-Ball QP](https://www.deep-ml.com/math-problems/419) | hard | 2026-11-27 | [solution](math/0419-kkt-on-the-l1-ball-qp) |
 
