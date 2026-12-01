@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:34:21.848Z",
+  "generated_at": "2026-12-01T11:45:00.889Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -810,6 +810,17 @@
       "path": "math/0451-ridge-through-the-svd-shrinkage-factors-and-effective-degrees-of-freedom",
       "first_solved_at": "2026-12-01T11:34:20.661Z",
       "last_pushed_at": "2026-12-01T11:34:20.661Z"
+    },
+    "math:453": {
+      "kind": "math",
+      "id": "453",
+      "title": "The Lasso's First Knot and the Coordinate Update",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/453",
+      "path": "math/0453-the-lasso-s-first-knot-and-the-coordinate-update",
+      "first_solved_at": "2026-12-01T11:45:00.158Z",
+      "last_pushed_at": "2026-12-01T11:45:00.158Z"
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 39 problems · 2 labs · 24 math · 1 intuition
+**67** solved · 39 problems · 2 labs · 25 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -78,6 +78,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Ridge as Ordinary Least Squares on Virtual Data](https://www.deep-ml.com/math-problems/452) | medium | 2026-12-01 | [solution](math/0452-ridge-as-ordinary-least-squares-on-virtual-data) |
 | [Ridge Through the SVD: Shrinkage Factors and Effective Degrees of Freedom](https://www.deep-ml.com/math-problems/451) | medium | 2026-12-01 | [solution](math/0451-ridge-through-the-svd-shrinkage-factors-and-effective-degrees-of-freedom) |
 | [Subgradients, Lipschitz Smoothness and Strong Convexity](https://www.deep-ml.com/math-problems/418) | medium | 2026-11-27 | [solution](math/0418-subgradients-lipschitz-smoothness-and-strong-convexity) |
+| [The Lasso's First Knot and the Coordinate Update](https://www.deep-ml.com/math-problems/453) | medium | 2026-12-01 | [solution](math/0453-the-lasso-s-first-knot-and-the-coordinate-update) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-27 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-27 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [What Goes Wrong in High Dimensions](https://www.deep-ml.com/math-problems/109) | medium | 2026-11-30 | [solution](math/0109-what-goes-wrong-in-high-dimensions) |
