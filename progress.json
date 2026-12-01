@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:22:08.254Z",
+  "generated_at": "2026-12-01T11:28:34.294Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -788,6 +788,17 @@
       "path": "math/0026-maximum-likelihood-and-map",
       "first_solved_at": "2026-12-01T11:22:07.583Z",
       "last_pushed_at": "2026-12-01T11:22:07.583Z"
+    },
+    "math:452": {
+      "kind": "math",
+      "id": "452",
+      "title": "Ridge as Ordinary Least Squares on Virtual Data",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/452",
+      "path": "math/0452-ridge-as-ordinary-least-squares-on-virtual-data",
+      "first_solved_at": "2026-12-01T11:28:33.528Z",
+      "last_pushed_at": "2026-12-01T11:28:33.528Z"
     }
   }
 }
