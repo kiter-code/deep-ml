@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:45:00.889Z",
+  "generated_at": "2026-12-01T11:53:03.167Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -821,6 +821,19 @@
       "path": "math/0453-the-lasso-s-first-knot-and-the-coordinate-update",
       "first_solved_at": "2026-12-01T11:45:00.158Z",
       "last_pushed_at": "2026-12-01T11:45:00.158Z"
+    },
+    "problem:198": {
+      "kind": "problem",
+      "id": "198",
+      "title": "Implement Weight Decay as L2 Regularization",
+      "difficulty": "easy",
+      "category": "Regularization",
+      "url": "https://www.deep-ml.com/problems/198",
+      "path": "problems/0198-implement-weight-decay-as-l2-regularization",
+      "first_solved_at": "2026-12-01T11:53:02.427Z",
+      "last_pushed_at": "2026-12-01T11:53:02.427Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
