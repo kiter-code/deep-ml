@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:28:34.294Z",
+  "generated_at": "2026-12-01T11:34:21.848Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -799,6 +799,17 @@
       "path": "math/0452-ridge-as-ordinary-least-squares-on-virtual-data",
       "first_solved_at": "2026-12-01T11:28:33.528Z",
       "last_pushed_at": "2026-12-01T11:28:33.528Z"
+    },
+    "math:451": {
+      "kind": "math",
+      "id": "451",
+      "title": "Ridge Through the SVD: Shrinkage Factors and Effective Degrees of Freedom",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/451",
+      "path": "math/0451-ridge-through-the-svd-shrinkage-factors-and-effective-degrees-of-freedom",
+      "first_solved_at": "2026-12-01T11:34:20.661Z",
+      "last_pushed_at": "2026-12-01T11:34:20.661Z"
     }
   }
 }
