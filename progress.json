@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:33:24.794Z",
+  "generated_at": "2026-12-01T10:38:04.669Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -727,6 +727,19 @@
       "path": "math/0397-risk-functions-of-estimators-mean-median-constant-and-shrinkage-bayes-risk-and-minimax",
       "first_solved_at": "2026-12-01T09:33:24.009Z",
       "last_pushed_at": "2026-12-01T09:33:24.009Z"
+    },
+    "problem:1761": {
+      "kind": "problem",
+      "id": "1761",
+      "title": "Risk Functions of Mean, Median and Shrinkage Estimators",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1761",
+      "path": "problems/1761-risk-functions-of-mean-median-and-shrinkage-estimators",
+      "first_solved_at": "2026-12-01T10:38:02.603Z",
+      "last_pushed_at": "2026-12-01T10:38:02.603Z",
+      "language": "python",
+      "lines": 139
     }
   }
 }
