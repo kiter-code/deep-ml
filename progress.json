@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:53:24.248Z",
+  "generated_at": "2026-12-03T07:56:27.807Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -899,6 +899,19 @@
       "last_pushed_at": "2026-12-03T07:53:23.289Z",
       "language": "python",
       "lines": 42
+    },
+    "problem:199": {
+      "kind": "problem",
+      "id": "199",
+      "title": "Early Stopping Based on Validation Loss Plateau",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/199",
+      "path": "problems/0199-early-stopping-based-on-validation-loss-plateau",
+      "first_solved_at": "2026-12-03T07:56:27.132Z",
+      "last_pushed_at": "2026-12-03T07:56:27.132Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
