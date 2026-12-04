@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**77** solved · 47 problems · 2 labs · 25 math · 3 intuition
+**78** solved · 47 problems · 2 labs · 25 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -102,6 +102,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-04 | [solution](intuition/move-together-do-they-move-together) |
+| [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-04 | [solution](intuition/how-many-heads-how-many-heads) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-04 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-01 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 
