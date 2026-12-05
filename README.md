@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 47 problems · 2 labs · 25 math · 5 intuition
+**80** solved · 47 problems · 2 labs · 26 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-11-25 | [solution](math/0018-descriptive-statistics) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-11-26 | [solution](math/0030-ml-workflow-basics) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-11-27 | [solution](math/0043-model-selection-cv-aic-and-bic) |
+| [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-05 | [solution](math/0019-probability-fundamentals) |
 | [$C_p$, AIC, BIC, and Adjusted $R^2$](https://www.deep-ml.com/math-problems/93) | medium | 2026-11-27 | [solution](math/0093-c-p-aic-bic-and-adjusted-r-2) |
 | [A Finite-Class PAC Bound from Hoeffding and the Union Bound](https://www.deep-ml.com/math-problems/398) | medium | 2026-12-01 | [solution](math/0398-a-finite-class-pac-bound-from-hoeffding-and-the-union-bound) |
 | [Best Subset and Stepwise Selection](https://www.deep-ml.com/math-problems/107) | medium | 2026-11-30 | [solution](math/0107-best-subset-and-stepwise-selection) |
