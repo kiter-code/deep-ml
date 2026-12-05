@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:08:11.709Z",
+  "generated_at": "2026-12-05T18:28:45.434Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -999,6 +999,17 @@
       "path": "math/0033-expectation-and-variance-algebra",
       "first_solved_at": "2026-12-05T10:08:11.131Z",
       "last_pushed_at": "2026-12-05T10:08:11.131Z"
+    },
+    "math:357": {
+      "kind": "math",
+      "id": "357",
+      "title": "Law of Total Expectation and Total Variance: Lightbulbs and a Two-Component Mixture",
+      "difficulty": "easy",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/357",
+      "path": "math/0357-law-of-total-expectation-and-total-variance-lightbulbs-and-a-two-component-mixture",
+      "first_solved_at": "2026-12-05T18:28:44.748Z",
+      "last_pushed_at": "2026-12-05T18:28:44.748Z"
     }
   }
 }
