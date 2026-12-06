@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:49:50.732Z",
+  "generated_at": "2026-12-06T10:36:29.989Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1071,6 +1071,17 @@
       "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
       "first_solved_at": "2026-12-06T09:49:50.131Z",
       "last_pushed_at": "2026-12-06T09:49:50.131Z"
+    },
+    "math:73": {
+      "kind": "math",
+      "id": "73",
+      "title": "Standard Error and the Sampling Distribution of an Estimator",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/73",
+      "path": "math/0073-standard-error-and-the-sampling-distribution-of-an-estimator",
+      "first_solved_at": "2026-12-06T10:36:29.420Z",
+      "last_pushed_at": "2026-12-06T10:36:29.420Z"
     }
   }
 }
