@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**84** solved · 48 problems · 2 labs · 28 math · 6 intuition
+**85** solved · 48 problems · 2 labs · 28 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -111,6 +111,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-04 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-01 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-05 | [solution](intuition/until-the-first-six-until-the-first-six) |
+| [Why sums look like bells](https://www.deep-ml.com/intuition/why-sums-look-like-bells) | easy | 2026-12-06 | [solution](intuition/why-sums-look-like-bells-why-sums-look-like-bells) |
 
 ---
 
