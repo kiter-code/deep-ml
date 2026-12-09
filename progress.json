@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:44:31.990Z",
+  "generated_at": "2026-12-09T11:54:12.867Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1093,6 +1093,17 @@
       "path": "math/0074-properties-of-estimators-bias-consistency-efficiency",
       "first_solved_at": "2026-12-09T11:44:31.258Z",
       "last_pushed_at": "2026-12-09T11:44:31.258Z"
+    },
+    "math:358": {
+      "kind": "math",
+      "id": "358",
+      "title": "Heavy Tails: Student t Variance, Cauchy Quantiles and Why the Cauchy Mean Does Not Exist",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/358",
+      "path": "math/0358-heavy-tails-student-t-variance-cauchy-quantiles-and-why-the-cauchy-mean-does-not-exist",
+      "first_solved_at": "2026-12-09T11:54:11.916Z",
+      "last_pushed_at": "2026-12-09T11:54:11.916Z"
     }
   }
 }
