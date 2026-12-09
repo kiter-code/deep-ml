@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:54:12.867Z",
+  "generated_at": "2026-12-09T12:26:07.559Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1104,6 +1104,17 @@
       "path": "math/0358-heavy-tails-student-t-variance-cauchy-quantiles-and-why-the-cauchy-mean-does-not-exist",
       "first_solved_at": "2026-12-09T11:54:11.916Z",
       "last_pushed_at": "2026-12-09T11:54:11.916Z"
+    },
+    "math:620": {
+      "kind": "math",
+      "id": "620",
+      "title": "Combining Unbiased Estimators: Inverse-Variance Weights and the BLUE",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/620",
+      "path": "math/0620-combining-unbiased-estimators-inverse-variance-weights-and-the-blue",
+      "first_solved_at": "2026-12-09T12:26:06.897Z",
+      "last_pushed_at": "2026-12-09T12:26:06.897Z"
     }
   }
 }
