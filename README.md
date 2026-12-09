@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**88** solved · 48 problems · 2 labs · 31 math · 7 intuition
+**89** solved · 48 problems · 2 labs · 32 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -101,6 +101,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-11-30 | [solution](math/0118-interpolation-and-double-descent) |
 | [KKT on the l1-Ball QP](https://www.deep-ml.com/math-problems/419) | hard | 2026-11-27 | [solution](math/0419-kkt-on-the-l1-ball-qp) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-12-01 | [solution](math/0026-maximum-likelihood-and-map) |
+| [Properties of Estimators: Bias, Consistency, Efficiency](https://www.deep-ml.com/math-problems/74) | hard | 2026-12-09 | [solution](math/0074-properties-of-estimators-bias-consistency-efficiency) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-01 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 | [Risk Functions of Estimators: Mean, Median, Constant and Shrinkage; Bayes Risk and Minimax](https://www.deep-ml.com/math-problems/397) | hard | 2026-12-01 | [solution](math/0397-risk-functions-of-estimators-mean-median-constant-and-shrinkage-bayes-risk-and-minimax) |
 

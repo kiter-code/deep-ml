@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:36:29.989Z",
+  "generated_at": "2026-12-09T11:44:31.990Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1082,6 +1082,17 @@
       "path": "math/0073-standard-error-and-the-sampling-distribution-of-an-estimator",
       "first_solved_at": "2026-12-06T10:36:29.420Z",
       "last_pushed_at": "2026-12-06T10:36:29.420Z"
+    },
+    "math:74": {
+      "kind": "math",
+      "id": "74",
+      "title": "Properties of Estimators: Bias, Consistency, Efficiency",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/74",
+      "path": "math/0074-properties-of-estimators-bias-consistency-efficiency",
+      "first_solved_at": "2026-12-09T11:44:31.258Z",
+      "last_pushed_at": "2026-12-09T11:44:31.258Z"
     }
   }
 }
