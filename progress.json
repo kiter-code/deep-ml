@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:37:26.664Z",
+  "generated_at": "2026-12-09T13:46:25.617Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1126,6 +1126,19 @@
       "path": "math/0621-the-sample-mean-of-correlated-observations-variance-its-floor-and-a-biased-s",
       "first_solved_at": "2026-12-09T12:37:25.939Z",
       "last_pushed_at": "2026-12-09T12:37:25.939Z"
+    },
+    "problem:342": {
+      "kind": "problem",
+      "id": "342",
+      "title": "Demonstrate Law of Large Numbers with Sampling",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/342",
+      "path": "problems/0342-demonstrate-law-of-large-numbers-with-sampling",
+      "first_solved_at": "2026-12-09T13:46:24.930Z",
+      "last_pushed_at": "2026-12-09T13:46:24.930Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
