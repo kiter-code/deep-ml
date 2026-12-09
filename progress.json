@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:26:07.559Z",
+  "generated_at": "2026-12-09T12:37:26.664Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1115,6 +1115,17 @@
       "path": "math/0620-combining-unbiased-estimators-inverse-variance-weights-and-the-blue",
       "first_solved_at": "2026-12-09T12:26:06.897Z",
       "last_pushed_at": "2026-12-09T12:26:06.897Z"
+    },
+    "math:621": {
+      "kind": "math",
+      "id": "621",
+      "title": "The Sample Mean of Correlated Observations: Variance, Its Floor and a Biased S²",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/621",
+      "path": "math/0621-the-sample-mean-of-correlated-observations-variance-its-floor-and-a-biased-s",
+      "first_solved_at": "2026-12-09T12:37:25.939Z",
+      "last_pushed_at": "2026-12-09T12:37:25.939Z"
     }
   }
 }
