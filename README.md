@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**107** solved · 53 problems · 2 labs · 44 math · 8 intuition
+**108** solved · 53 problems · 2 labs · 45 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -104,6 +104,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Multicollinearity and the Variance Inflation Factor](https://www.deep-ml.com/math-problems/79) | medium | 2026-12-10 | [solution](math/0079-multicollinearity-and-the-variance-inflation-factor) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-11-27 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-11-27 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
+| [Qualitative Predictors, Dummy Coding and Interactions](https://www.deep-ml.com/math-problems/105) | medium | 2026-12-10 | [solution](math/0105-qualitative-predictors-dummy-coding-and-interactions) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-11-27 | [solution](math/0031-regularization-and-generalization) |
 | [Ridge as Ordinary Least Squares on Virtual Data](https://www.deep-ml.com/math-problems/452) | medium | 2026-12-01 | [solution](math/0452-ridge-as-ordinary-least-squares-on-virtual-data) |
 | [Ridge Through the SVD: Shrinkage Factors and Effective Degrees of Freedom](https://www.deep-ml.com/math-problems/451) | medium | 2026-12-01 | [solution](math/0451-ridge-through-the-svd-shrinkage-factors-and-effective-degrees-of-freedom) |
