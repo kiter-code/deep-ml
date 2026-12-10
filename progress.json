@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:17:10.333Z",
+  "generated_at": "2026-12-10T10:55:47.670Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1165,6 +1165,19 @@
       "last_pushed_at": "2026-12-09T18:17:09.589Z",
       "language": "python",
       "lines": 67
+    },
+    "intuition:which-coin-did-they-flip": {
+      "kind": "intuition",
+      "id": "which-coin-did-they-flip",
+      "title": "Which coin did they flip?",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/which-coin-did-they-flip",
+      "path": "intuition/which-coin-did-they-flip-which-coin-did-they-flip",
+      "first_solved_at": "2026-12-10T10:55:46.901Z",
+      "last_pushed_at": "2026-12-10T10:55:46.901Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
