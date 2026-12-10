@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**103** solved · 53 problems · 2 labs · 40 math · 8 intuition
+**104** solved · 53 problems · 2 labs · 41 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -104,6 +104,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-11-27 | [solution](math/0031-regularization-and-generalization) |
 | [Ridge as Ordinary Least Squares on Virtual Data](https://www.deep-ml.com/math-problems/452) | medium | 2026-12-01 | [solution](math/0452-ridge-as-ordinary-least-squares-on-virtual-data) |
 | [Ridge Through the SVD: Shrinkage Factors and Effective Degrees of Freedom](https://www.deep-ml.com/math-problems/451) | medium | 2026-12-01 | [solution](math/0451-ridge-through-the-svd-shrinkage-factors-and-effective-degrees-of-freedom) |
+| [RSE, $R^2$, and the F-Statistic for Overall Significance](https://www.deep-ml.com/math-problems/76) | medium | 2026-12-10 | [solution](math/0076-rse-r-2-and-the-f-statistic-for-overall-significance) |
 | [Subgradients, Lipschitz Smoothness and Strong Convexity](https://www.deep-ml.com/math-problems/418) | medium | 2026-11-27 | [solution](math/0418-subgradients-lipschitz-smoothness-and-strong-convexity) |
 | [The Lasso's First Knot and the Coordinate Update](https://www.deep-ml.com/math-problems/453) | medium | 2026-12-01 | [solution](math/0453-the-lasso-s-first-knot-and-the-coordinate-update) |
 | [The Sample Mean of Correlated Observations: Variance, Its Floor and a Biased S²](https://www.deep-ml.com/math-problems/621) | medium | 2026-12-09 | [solution](math/0621-the-sample-mean-of-correlated-observations-variance-its-floor-and-a-biased-s) |
