@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:46:10.338Z",
+  "generated_at": "2026-12-10T14:56:56.402Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1211,6 +1211,17 @@
       "path": "math/0384-the-categorical-mle-by-lagrange-multipliers",
       "first_solved_at": "2026-12-10T12:46:09.590Z",
       "last_pushed_at": "2026-12-10T12:46:09.590Z"
+    },
+    "math:385": {
+      "kind": "math",
+      "id": "385",
+      "title": "Method of Moments vs Maximum Likelihood for a Uniform",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/385",
+      "path": "math/0385-method-of-moments-vs-maximum-likelihood-for-a-uniform",
+      "first_solved_at": "2026-12-10T14:56:51.103Z",
+      "last_pushed_at": "2026-12-10T14:56:51.103Z"
     }
   }
 }
