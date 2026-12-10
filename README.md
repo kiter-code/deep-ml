@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**102** solved · 53 problems · 2 labs · 39 math · 8 intuition
+**103** solved · 53 problems · 2 labs · 40 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -91,6 +91,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [A Finite-Class PAC Bound from Hoeffding and the Union Bound](https://www.deep-ml.com/math-problems/398) | medium | 2026-12-01 | [solution](math/0398-a-finite-class-pac-bound-from-hoeffding-and-the-union-bound) |
 | [Best Subset and Stepwise Selection](https://www.deep-ml.com/math-problems/107) | medium | 2026-11-30 | [solution](math/0107-best-subset-and-stepwise-selection) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-11-27 | [solution](math/0039-bias-variance-decomposition) |
+| [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-10 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-06 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Heavy Tails: Student t Variance, Cauchy Quantiles and Why the Cauchy Mean Does Not Exist](https://www.deep-ml.com/math-problems/358) | medium | 2026-12-09 | [solution](math/0358-heavy-tails-student-t-variance-cauchy-quantiles-and-why-the-cauchy-mean-does-not-exist) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
