@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**105** solved · 53 problems · 2 labs · 42 math · 8 intuition
+**106** solved · 53 problems · 2 labs · 43 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -97,6 +97,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Heavy Tails: Student t Variance, Cauchy Quantiles and Why the Cauchy Mean Does Not Exist](https://www.deep-ml.com/math-problems/358) | medium | 2026-12-09 | [solution](math/0358-heavy-tails-student-t-variance-cauchy-quantiles-and-why-the-cauchy-mean-does-not-exist) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-10 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
+| [Leverage, Outliers, and Cook's Distance](https://www.deep-ml.com/math-problems/78) | medium | 2026-12-10 | [solution](math/0078-leverage-outliers-and-cook-s-distance) |
 | [LOOCV vs $k$-Fold: the Bias-Variance of $k$](https://www.deep-ml.com/math-problems/80) | medium | 2026-11-27 | [solution](math/0080-loocv-vs-k-fold-the-bias-variance-of-k) |
 | [Method of Moments vs Maximum Likelihood for a Uniform](https://www.deep-ml.com/math-problems/385) | medium | 2026-12-10 | [solution](math/0385-method-of-moments-vs-maximum-likelihood-for-a-uniform) |
 | [Missing-Data Mechanisms: MCAR, MAR, NMAR and the Bias of Mean Imputation](https://www.deep-ml.com/math-problems/354) | medium | 2026-11-26 | [solution](math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation) |
