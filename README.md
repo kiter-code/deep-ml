@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**101** solved · 52 problems · 2 labs · 39 math · 8 intuition
+**102** solved · 53 problems · 2 labs · 39 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Early Stopping Based on Validation Loss](https://www.deep-ml.com/problems/135) | easy | 2026-12-03 | [solution](problems/0135-implement-early-stopping-based-on-validation-loss) |
 | [Implement Weight Decay as L2 Regularization](https://www.deep-ml.com/problems/198) | easy | 2026-12-01 | [solution](problems/0198-implement-weight-decay-as-l2-regularization) |
 | [Label Encoding for Ordinal Variables](https://www.deep-ml.com/problems/356) | easy | 2026-11-26 | [solution](problems/0356-label-encoding-for-ordinal-variables) |
+| [Method of Moments vs MLE for Gaussian and Uniform Data](https://www.deep-ml.com/problems/1747) | easy | 2026-12-10 | [solution](problems/1747-method-of-moments-vs-mle-for-gaussian-and-uniform-data) |
 | [Min-Max Scaling of Feature Values](https://www.deep-ml.com/problems/112) | easy | 2026-11-26 | [solution](problems/0112-min-max-scaling-of-feature-values) |
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-11-26 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
 | [Random Shuffle of Dataset](https://www.deep-ml.com/problems/29) | easy | 2026-11-26 | [solution](problems/0029-random-shuffle-of-dataset) |

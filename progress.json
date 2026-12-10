@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:25:10.495Z",
+  "generated_at": "2026-12-10T15:27:56.194Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1235,6 +1235,19 @@
       "last_pushed_at": "2026-12-10T15:25:09.287Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:1747": {
+      "kind": "problem",
+      "id": "1747",
+      "title": "Method of Moments vs MLE for Gaussian and Uniform Data",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1747",
+      "path": "problems/1747-method-of-moments-vs-mle-for-gaussian-and-uniform-data",
+      "first_solved_at": "2026-12-10T15:27:54.725Z",
+      "last_pushed_at": "2026-12-10T15:27:54.725Z",
+      "language": "python",
+      "lines": 61
     }
   }
 }
