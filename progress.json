@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:58:57.225Z",
+  "generated_at": "2026-12-10T12:07:10.254Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1189,6 +1189,17 @@
       "path": "math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities",
       "first_solved_at": "2026-12-10T10:58:56.426Z",
       "last_pushed_at": "2026-12-10T10:58:56.426Z"
+    },
+    "math:156": {
+      "kind": "math",
+      "id": "156",
+      "title": "Least Squares as Maximum Likelihood under Gaussian Noise",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/156",
+      "path": "math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise",
+      "first_solved_at": "2026-12-10T12:07:09.603Z",
+      "last_pushed_at": "2026-12-10T12:07:09.603Z"
     }
   }
 }

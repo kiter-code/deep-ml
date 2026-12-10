@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**97** solved · 51 problems · 2 labs · 36 math · 8 intuition
+**98** solved · 51 problems · 2 labs · 37 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -91,6 +91,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-06 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Heavy Tails: Student t Variance, Cauchy Quantiles and Why the Cauchy Mean Does Not Exist](https://www.deep-ml.com/math-problems/358) | medium | 2026-12-09 | [solution](math/0358-heavy-tails-student-t-variance-cauchy-quantiles-and-why-the-cauchy-mean-does-not-exist) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
+| [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-10 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |
 | [LOOCV vs $k$-Fold: the Bias-Variance of $k$](https://www.deep-ml.com/math-problems/80) | medium | 2026-11-27 | [solution](math/0080-loocv-vs-k-fold-the-bias-variance-of-k) |
 | [Missing-Data Mechanisms: MCAR, MAR, NMAR and the Bias of Mean Imputation](https://www.deep-ml.com/math-problems/354) | medium | 2026-11-26 | [solution](math/0354-missing-data-mechanisms-mcar-mar-nmar-and-the-bias-of-mean-imputation) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-11-27 | [solution](math/0006-optimization-convexity-and-critical-points) |
