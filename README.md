@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**104** solved · 53 problems · 2 labs · 41 math · 8 intuition
+**105** solved · 53 problems · 2 labs · 42 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -93,6 +93,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-11-27 | [solution](math/0039-bias-variance-decomposition) |
 | [Coefficient Standard Errors, t-Statistics, and p-Values](https://www.deep-ml.com/math-problems/75) | medium | 2026-12-10 | [solution](math/0075-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-12-06 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
+| [Confidence Intervals vs Prediction Intervals](https://www.deep-ml.com/math-problems/77) | medium | 2026-12-10 | [solution](math/0077-confidence-intervals-vs-prediction-intervals) |
 | [Heavy Tails: Student t Variance, Cauchy Quantiles and Why the Cauchy Mean Does Not Exist](https://www.deep-ml.com/math-problems/358) | medium | 2026-12-09 | [solution](math/0358-heavy-tails-student-t-variance-cauchy-quantiles-and-why-the-cauchy-mean-does-not-exist) |
 | [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-06 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 | [Least Squares as Maximum Likelihood under Gaussian Noise](https://www.deep-ml.com/math-problems/156) | medium | 2026-12-10 | [solution](math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:15:31.214Z",
+  "generated_at": "2026-12-10T16:55:56.149Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1270,6 +1270,17 @@
       "path": "math/0076-rse-r-2-and-the-f-statistic-for-overall-significance",
       "first_solved_at": "2026-12-10T16:15:30.588Z",
       "last_pushed_at": "2026-12-10T16:15:30.588Z"
+    },
+    "math:77": {
+      "kind": "math",
+      "id": "77",
+      "title": "Confidence Intervals vs Prediction Intervals",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/77",
+      "path": "math/0077-confidence-intervals-vs-prediction-intervals",
+      "first_solved_at": "2026-12-10T16:55:55.317Z",
+      "last_pushed_at": "2026-12-10T16:55:55.317Z"
     }
   }
 }
