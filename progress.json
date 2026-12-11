@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:49:01.213Z",
+  "generated_at": "2026-12-11T14:06:11.346Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1325,6 +1325,17 @@
       "path": "math/0630-regressing-y-on-x-versus-x-on-y-two-slopes-whose-product-is-r",
       "first_solved_at": "2026-12-11T08:48:59.528Z",
       "last_pushed_at": "2026-12-11T08:48:59.528Z"
+    },
+    "math:631": {
+      "kind": "math",
+      "id": "631",
+      "title": "Duplicating Every Row in OLS: Same Coefficients, Falsely Smaller Standard Errors",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/631",
+      "path": "math/0631-duplicating-every-row-in-ols-same-coefficients-falsely-smaller-standard-errors",
+      "first_solved_at": "2026-12-11T14:06:10.347Z",
+      "last_pushed_at": "2026-12-11T14:06:10.347Z"
     }
   }
 }
