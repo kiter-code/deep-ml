@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**108** solved · 53 problems · 2 labs · 45 math · 8 intuition
+**109** solved · 53 problems · 2 labs · 46 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -85,6 +85,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-11-26 | [solution](math/0030-ml-workflow-basics) |
 | [Model Selection: CV, AIC, and BIC](https://www.deep-ml.com/math-problems/43) | easy | 2026-11-27 | [solution](math/0043-model-selection-cv-aic-and-bic) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-12-05 | [solution](math/0019-probability-fundamentals) |
+| [Regressing Y on X Versus X on Y: Two Slopes Whose Product Is r²](https://www.deep-ml.com/math-problems/630) | easy | 2026-12-11 | [solution](math/0630-regressing-y-on-x-versus-x-on-y-two-slopes-whose-product-is-r) |
 | [Standard Error and the Sampling Distribution of an Estimator](https://www.deep-ml.com/math-problems/73) | easy | 2026-12-06 | [solution](math/0073-standard-error-and-the-sampling-distribution-of-an-estimator) |
 | [The Categorical MLE by Lagrange Multipliers](https://www.deep-ml.com/math-problems/384) | easy | 2026-12-10 | [solution](math/0384-the-categorical-mle-by-lagrange-multipliers) |
 | [$C_p$, AIC, BIC, and Adjusted $R^2$](https://www.deep-ml.com/math-problems/93) | medium | 2026-11-27 | [solution](math/0093-c-p-aic-bic-and-adjusted-r-2) |

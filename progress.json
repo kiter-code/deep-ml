@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:26:16.571Z",
+  "generated_at": "2026-12-11T08:49:01.213Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1314,6 +1314,17 @@
       "path": "math/0105-qualitative-predictors-dummy-coding-and-interactions",
       "first_solved_at": "2026-12-10T21:26:15.911Z",
       "last_pushed_at": "2026-12-10T21:26:15.911Z"
+    },
+    "math:630": {
+      "kind": "math",
+      "id": "630",
+      "title": "Regressing Y on X Versus X on Y: Two Slopes Whose Product Is r²",
+      "difficulty": "easy",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/630",
+      "path": "math/0630-regressing-y-on-x-versus-x-on-y-two-slopes-whose-product-is-r",
+      "first_solved_at": "2026-12-11T08:48:59.528Z",
+      "last_pushed_at": "2026-12-11T08:48:59.528Z"
     }
   }
 }
