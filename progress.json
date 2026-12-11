@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:30:30.200Z",
+  "generated_at": "2026-12-11T21:40:59.356Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1386,6 +1386,19 @@
       "last_pushed_at": "2026-12-11T21:30:29.427Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:1364": {
+      "kind": "problem",
+      "id": "1364",
+      "title": "Variance Inflation Factors",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1364",
+      "path": "problems/1364-variance-inflation-factors",
+      "first_solved_at": "2026-12-11T21:40:58.617Z",
+      "last_pushed_at": "2026-12-11T21:40:58.617Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
