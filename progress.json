@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:42:44.906Z",
+  "generated_at": "2026-12-11T19:25:59.040Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1360,6 +1360,19 @@
       "last_pushed_at": "2026-12-11T15:42:44.241Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:1362": {
+      "kind": "problem",
+      "id": "1362",
+      "title": "Confidence Intervals versus Prediction Intervals",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1362",
+      "path": "problems/1362-confidence-intervals-versus-prediction-intervals",
+      "first_solved_at": "2026-12-11T19:25:58.197Z",
+      "last_pushed_at": "2026-12-11T19:25:58.197Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
