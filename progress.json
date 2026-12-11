@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:06:11.346Z",
+  "generated_at": "2026-12-11T14:16:27.429Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1336,6 +1336,17 @@
       "path": "math/0631-duplicating-every-row-in-ols-same-coefficients-falsely-smaller-standard-errors",
       "first_solved_at": "2026-12-11T14:06:10.347Z",
       "last_pushed_at": "2026-12-11T14:06:10.347Z"
+    },
+    "math:652": {
+      "kind": "math",
+      "id": "652",
+      "title": "Gauss-Markov: When OLS Is BLUE and What GLS Fixes",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/652",
+      "path": "math/0652-gauss-markov-when-ols-is-blue-and-what-gls-fixes",
+      "first_solved_at": "2026-12-11T14:16:26.787Z",
+      "last_pushed_at": "2026-12-11T14:16:26.787Z"
     }
   }
 }
