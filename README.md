@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**116** solved · 57 problems · 2 labs · 49 math · 8 intuition
+**117** solved · 58 problems · 2 labs · 49 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Label Encoding for Ordinal Variables](https://www.deep-ml.com/problems/356) | easy | 2026-11-26 | [solution](problems/0356-label-encoding-for-ordinal-variables) |
 | [Method of Moments vs MLE for Gaussian and Uniform Data](https://www.deep-ml.com/problems/1747) | easy | 2026-12-10 | [solution](problems/1747-method-of-moments-vs-mle-for-gaussian-and-uniform-data) |
 | [Min-Max Scaling of Feature Values](https://www.deep-ml.com/problems/112) | easy | 2026-11-26 | [solution](problems/0112-min-max-scaling-of-feature-values) |
+| [Numerical Derivatives: Forward, Centered and Second Differences](https://www.deep-ml.com/problems/2854) | easy | 2026-12-11 | [solution](problems/2854-numerical-derivatives-forward-centered-and-second-differences) |
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-11-26 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
 | [Random Shuffle of Dataset](https://www.deep-ml.com/problems/29) | easy | 2026-11-26 | [solution](problems/0029-random-shuffle-of-dataset) |
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-11-26 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |

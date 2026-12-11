@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:48:43.867Z",
+  "generated_at": "2026-12-11T21:51:04.827Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1410,6 +1410,19 @@
       "path": "math/0650-what-each-loss-estimates-mean-median-quantile-and-frequency",
       "first_solved_at": "2026-12-11T21:48:42.947Z",
       "last_pushed_at": "2026-12-11T21:48:42.947Z"
+    },
+    "problem:2854": {
+      "kind": "problem",
+      "id": "2854",
+      "title": "Numerical Derivatives: Forward, Centered and Second Differences",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/2854",
+      "path": "problems/2854-numerical-derivatives-forward-centered-and-second-differences",
+      "first_solved_at": "2026-12-11T21:51:03.954Z",
+      "last_pushed_at": "2026-12-11T21:51:03.954Z",
+      "language": "python",
+      "lines": 90
     }
   }
 }
