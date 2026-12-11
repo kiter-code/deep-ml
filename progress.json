@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:16:27.429Z",
+  "generated_at": "2026-12-11T15:42:44.906Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1347,6 +1347,19 @@
       "path": "math/0652-gauss-markov-when-ols-is-blue-and-what-gls-fixes",
       "first_solved_at": "2026-12-11T14:16:26.787Z",
       "last_pushed_at": "2026-12-11T14:16:26.787Z"
+    },
+    "problem:1361": {
+      "kind": "problem",
+      "id": "1361",
+      "title": "RSE, R-Squared and the F-Statistic",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1361",
+      "path": "problems/1361-rse-r-squared-and-the-f-statistic",
+      "first_solved_at": "2026-12-11T15:42:44.241Z",
+      "last_pushed_at": "2026-12-11T15:42:44.241Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
