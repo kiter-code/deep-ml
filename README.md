@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**115** solved · 57 problems · 2 labs · 48 math · 8 intuition
+**116** solved · 57 problems · 2 labs · 49 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -121,6 +121,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Sample Mean of Correlated Observations: Variance, Its Floor and a Biased S²](https://www.deep-ml.com/math-problems/621) | medium | 2026-12-09 | [solution](math/0621-the-sample-mean-of-correlated-observations-variance-its-floor-and-a-biased-s) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-27 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-27 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [What Each Loss Estimates: Mean, Median, Quantile and Frequency](https://www.deep-ml.com/math-problems/650) | medium | 2026-12-11 | [solution](math/0650-what-each-loss-estimates-mean-median-quantile-and-frequency) |
 | [What Goes Wrong in High Dimensions](https://www.deep-ml.com/math-problems/109) | medium | 2026-11-30 | [solution](math/0109-what-goes-wrong-in-high-dimensions) |
 | [When a Biased Estimator Wins: MSE of the Shrunk Gaussian Mean](https://www.deep-ml.com/math-problems/390) | medium | 2026-12-01 | [solution](math/0390-when-a-biased-estimator-wins-mse-of-the-shrunk-gaussian-mean) |
 | [Interpolation and Double Descent](https://www.deep-ml.com/math-problems/118) | hard | 2026-11-30 | [solution](math/0118-interpolation-and-double-descent) |

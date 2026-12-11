@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:40:59.356Z",
+  "generated_at": "2026-12-11T21:48:43.867Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1399,6 +1399,17 @@
       "last_pushed_at": "2026-12-11T21:40:58.617Z",
       "language": "python",
       "lines": 54
+    },
+    "math:650": {
+      "kind": "math",
+      "id": "650",
+      "title": "What Each Loss Estimates: Mean, Median, Quantile and Frequency",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/650",
+      "path": "math/0650-what-each-loss-estimates-mean-median-quantile-and-frequency",
+      "first_solved_at": "2026-12-11T21:48:42.947Z",
+      "last_pushed_at": "2026-12-11T21:48:42.947Z"
     }
   }
 }
