@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:34:09.175Z",
+  "generated_at": "2026-12-24T18:15:08.602Z",
   "items": {
     "math:18": {
       "kind": "math",
@@ -1462,6 +1462,19 @@
       "last_pushed_at": "2026-12-24T16:34:08.347Z",
       "language": "python",
       "lines": 32
+    },
+    "intuition:twenty-jelly-beans": {
+      "kind": "intuition",
+      "id": "twenty-jelly-beans",
+      "title": "Twenty jelly beans",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/twenty-jelly-beans",
+      "path": "intuition/twenty-jelly-beans-twenty-jelly-beans",
+      "first_solved_at": "2026-12-24T18:15:07.768Z",
+      "last_pushed_at": "2026-12-24T18:15:07.768Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
