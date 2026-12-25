@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**122** solved · 60 problems · 2 labs · 50 math · 10 intuition
+**123** solved · 60 problems · 2 labs · 51 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -124,6 +124,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Lasso's First Knot and the Coordinate Update](https://www.deep-ml.com/math-problems/453) | medium | 2026-12-01 | [solution](math/0453-the-lasso-s-first-knot-and-the-coordinate-update) |
 | [The Sample Mean of Correlated Observations: Variance, Its Floor and a Biased S²](https://www.deep-ml.com/math-problems/621) | medium | 2026-12-09 | [solution](math/0621-the-sample-mean-of-correlated-observations-variance-its-floor-and-a-biased-s) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-11-27 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
+| [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-12-25 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-27 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [What Each Loss Estimates: Mean, Median, Quantile and Frequency](https://www.deep-ml.com/math-problems/650) | medium | 2026-12-11 | [solution](math/0650-what-each-loss-estimates-mean-median-quantile-and-frequency) |
 | [What Goes Wrong in High Dimensions](https://www.deep-ml.com/math-problems/109) | medium | 2026-11-30 | [solution](math/0109-what-goes-wrong-in-high-dimensions) |
